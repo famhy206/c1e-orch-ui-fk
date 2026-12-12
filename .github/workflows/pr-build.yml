@@ -1,0 +1,7 @@
+name: pr-build
+on: pull_request_target
+jobs:
+  b:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo build
